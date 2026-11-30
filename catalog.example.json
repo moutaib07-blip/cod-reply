@@ -1,0 +1,24 @@
+{
+  "business": {
+    "name": "Your store",
+    "order_page": "https://example.com/order",
+    "delivery": "24-72h, nationwide",
+    "payment": "Cash on delivery"
+  },
+  "products": [
+    {
+      "id": "steam-brush",
+      "name": "Steam brush",
+      "keywords": ["brush", "brosse", "steam", "vapeur", "فرشاة"],
+      "price": 199,
+      "old_price": 299,
+      "currency": "MAD",
+      "variants": ["black", "white"],
+      "benefits": ["irons and brushes in one pass", "ready in 30 seconds"],
+      "delivery": "24-72h",
+      "payment": "Cash on delivery",
+      "url": "https://example.com/steam-brush",
+      "stock": true
+    }
+  ]
+}

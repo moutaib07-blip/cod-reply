@@ -1,0 +1,16 @@
+{
+  "name": "cod-reply",
+  "version": "0.1.0",
+  "description": "Self-hosted auto-reply agent for Facebook and Instagram messages and comments, built for cash-on-delivery sellers. Catalog-grounded answers, business hours, and a price-stays-in-DM rule.",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": { "cod-reply": "src/server.js" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "keywords": ["cash-on-delivery", "cod", "facebook", "instagram", "messenger", "webhook", "auto-reply", "ecommerce", "customer-support", "llm"],
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "dependencies": { "express": "^4.19.2" }
+}
